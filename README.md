@@ -1,2 +1,1 @@
-# Nists
-New to vibe coding 
+nista
